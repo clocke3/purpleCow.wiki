@@ -6,6 +6,10 @@ I will be referencing the [desktop version of Advanced REST Client](https://inst
 
 [[pics/get items.png]]
 
+[[pics/refresh delete all]]
+
+When starting the web API, the url automatically brings up the updated items list with what is implemented in the database. When starting, there are no items available. 
+
 ### Get item from database by ID
 
 ### Add new item to items database
