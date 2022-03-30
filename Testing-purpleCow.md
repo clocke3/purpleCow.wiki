@@ -37,13 +37,27 @@ This action can also be done from the browser by following the same url.
 
 ### Update item in items database 
 ***
+[[pics/put update 2.png]]
 
+To update an Item in the database, in the REST client create a PUT Http Request to the **localhost:3000/items/id** url. id refers to the ID linked to the Item that you want to update. DO NOT SEND THE REQUEST YET! We need to make the changes first.
+
+[[pics/content type post.png]]
+
+In the REST Client, create a header with the Name "Content-Type" and the Value "application/json". This will allow you to input the requested change in JSON format. 
+
+[[pics/put update 2 json.png]]
+
+Then, click on the Body tab and type in your item and the updates needed. This update can only change the name and the id. You cannot add new parameters. For this update, we are changing item with id 2 (which has a name of "Adam). We will be changing the Item's name to "Abraham". Now send the request.
+
+[[pics/refresh put update 2.png]]
+
+After refreshing the browser url, you will notice that Adam's name was changed.
 
 ### Delete an item in database
 ***
 
 [[pics/delete one by id.png]]
-To delete all the items in the database, in the REST client send a DELETE HTTP Request to the **localhost:3000/items/id** url. id refers to the ID linked to the Item that the user wants to delete.
+To delete all the items in the database, in the REST client send a DELETE HTTP Request to the **localhost:3000/items/id** url. id refers to the ID linked to the Item that the user wants to delete. In this example, we are removing Item with name "Debbie" and an ID of 1. 
 
 [[pics/refresh delete one by id.png]]
 When you refresh the browser on the localhost:3000/items url, you will see your item has been removed.
