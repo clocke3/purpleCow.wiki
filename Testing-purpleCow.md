@@ -15,10 +15,8 @@ To retrieve the items database between updates, in the REST client create a GET 
 
 ***
 
-### Add new item to items database
+### Add new item to database
 ***
-
-
 [[pics/content type post.png]]
 
 To add a new item to the database, in the REST client create a POST HTTP request to the **localhost:3000/items** url. DO NOT SEND THE REQUEST YET! We need to make the changes first. 
@@ -35,7 +33,18 @@ After refreshing the browser url, you will notice that the item is present in th
 
 ### Add multiple items to items database
 ***
+[[pics/content type post.png]]
+In the REST Client, create a header with the Name "Content-Type" and the Value "application/json". This will allow you to input the requested change in JSON format. 
+[[pics/post multiple items new endpoint.png]]. 
 
+Then, click on the Body tab and type in your items. To format this, you need to separate your items by commas and encapsulate them in brackets, like shown above.
+Then,  the REST client create a POST Http request to the **localhost:3000/items2** url. We are making this request to a different endpoint. 
+
+[[pics/console message post multiple.png]]
+In the response console of the REST client, a message will pop up saying that the items were added to the database. However they are not shown in the /items url. 
+
+[[pics/refresh browser multi items.png]]
+To see the update, go back to the **localhost:3000/items** url.
 
 ### Get item from database by ID
 ***
