@@ -39,12 +39,18 @@ This action can also be done from the browser by following the same url.
 ***
 
 
-### Delete an item in items database
+### Delete an item in database
 ***
 
+[[pics/delete one by id.png]]
+To delete all the items in the database, in the REST client send a DELETE HTTP Request to the **localhost:3000/items/id** url. id refers to the ID linked to the Item that the user wants to delete.
+
+[[pics/refresh delete one by id.png]]
+When you refresh the browser on the localhost:3000/items url, you will see your item has been removed.
 
 ### Delete all items in items database 
 ***
+
 [[pics/delete all.png]]
 
 To delete all the items in the database, in the REST client send a DELETE HTTP Request to the **localhost:3000/items** url.
