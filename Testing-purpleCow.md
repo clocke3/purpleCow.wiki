@@ -11,7 +11,7 @@ When starting the web API, the url automatically brings up the updated items lis
 
 [[pics/refresh delete all.png]]
 
-When starting the web API, the url automatically brings up the updated items list with what is implemented in the database. When starting, there are no items available. 
+To retrieve the items database between updates, in the REST client create a GET HTTP request to the localhost:3000/items url.
 
 ### Get item from database by ID
 ***
