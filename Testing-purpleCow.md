@@ -41,6 +41,7 @@ Then, click on the Body tab and type in your items. To format this, you need to 
 Then, in the REST client create a POST Http request to the **localhost:3000/items2** url. We are making this request to a different endpoint. 
 
 [[pics/console message post multiple.png]]
+
 In the response console of the REST client, a message will pop up saying that the items were added to the database. However they are not shown in the /items url. 
 
 [[pics/refresh browser multi items.png]]
