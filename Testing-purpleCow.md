@@ -13,13 +13,7 @@ When starting the web API, the url automatically brings up the updated items lis
 
 To retrieve the items database between updates, in the REST client create a GET HTTP request to the **localhost:3000/items** url.
 
-
 ***
-
-
-### Get item from database by ID
-***
-
 
 ### Add new item to items database
 ***
@@ -28,6 +22,18 @@ To retrieve the items database between updates, in the REST client create a GET 
 ### Add multiple items to items database
 ***
 
+
+### Get item from database by ID
+***
+
+[[pics/get specific id.png]]
+
+To grab an item from the database, in the REST client create a GET Http Request to the **localhost:3000/items/id** url. id refers to the id you want to grab from the database. In the client, the item will be retrieved in the response section below.
+
+[[pics/get browser specific id.png]]
+This action can also be done from the browser by following the same url. 
+
+***
 
 ### Update item in items database 
 ***
