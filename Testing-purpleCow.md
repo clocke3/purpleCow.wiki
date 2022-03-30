@@ -47,7 +47,7 @@ This action can also be done from the browser by following the same url.
 ***
 [[pics/delete all.png]]
 
-To delete all the items in the database, in the REST client send a DELETE HTTP Request to the localhost:3000/items url.
+To delete all the items in the database, in the REST client send a DELETE HTTP Request to the **localhost:3000/items** url.
 
 [[pics/refresh delete all.png]]
 When you refresh the browser, you will see that the items array is empty.
