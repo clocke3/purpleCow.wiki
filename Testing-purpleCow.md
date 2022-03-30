@@ -31,7 +31,7 @@ Then, click on the Body tab and type in your item. For this update, we are addin
 [[pics/refresh post one item.png]]
 After refreshing the browser url, you will notice that the item is present in the database.
 
-### Add multiple items to items database
+### Add multiple items to database
 ***
 [[pics/content type post.png]]
 In the REST Client, create a header with the Name "Content-Type" and the Value "application/json". This will allow you to input the requested change in JSON format. 
@@ -58,7 +58,7 @@ This action can also be done from the browser by following the same url.
 
 ***
 
-### Update item in items database 
+### Update item in database 
 ***
 [[pics/put update 2.png]]
 
@@ -85,7 +85,7 @@ To delete all the items in the database, in the REST client send a DELETE HTTP R
 [[pics/refresh delete one by id.png]]
 When you refresh the browser on the localhost:3000/items url, you will see your item has been removed.
 
-### Delete all items in items database 
+### Delete all items in database 
 ***
 
 [[pics/delete all.png]]
