@@ -6,5 +6,7 @@ In its debut, we have a proof of concept that allows the user to witness its mai
 
 To download the repository, please follow text written in Solution.md.
 
+[purpleCow's HTTP Capabilities](https://github.com/clocke3/purpleCow/wiki/purpleCow's-HTTP-functions)
+
 
 
